@@ -2,7 +2,7 @@
 
 Independent security researcher focused on vulnerability discovery and patch development in
 software — threat-intelligence platforms, offensive-security tooling, and the Linux
-kernel. Every item below is upstream-verified: a merged patch, a vendor advisory, or both.
+kernel. The work below includes upstream patches, vendor advisories, and vendor-confirmed reports.
 
 ---
 
@@ -15,6 +15,12 @@ kernel. Every item below is upstream-verified: a merged patch, a vendor advisory
 | [CVE-2026-132038](https://www.cve.org/CVERecord?id=CVE-2026-132038) | Rapid7 **Metasploit Framework** | Vulnerability discovered and responsibly disclosed to the Rapid7 Metasploit security team. Assigned CVE-2026-132038 with **discovery credit attributed to Ali Ganiyev**, as confirmed by Rapid7. | Vendor-confirmed CVE assignment — acknowledgment from the Metasploit security team. |
 
 > CVE-2026-121139 was reported independently by two researchers; credit is shared.
+
+#### Vendor-confirmed reports
+
+- **ClamAV — PESpin unpacker** — Reported an out-of-bounds read in `libclamav/spin.c` and provided an AddressSanitizer reproducer. Cisco engineering confirmed the issue and plans a fix; it is tracked internally as `CLAM-3205`. Cisco PSIRT assessed that the bounded read has no security impact requiring a CVE or security advisory.
+
+- **django-helpdesk** — Reported a staff-level information disclosure involving `ticket.merged_to` in the follow-up comment template context. Fixed in version **2.6.2** and tracked as `GHSA-9q63-wx3v-c32c`; a CVE was requested.
 
 #### Upstream patches and credited reports
 
